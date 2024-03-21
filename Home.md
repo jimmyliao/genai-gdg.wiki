@@ -3,6 +3,10 @@ Welcome to the genai-gdg wiki!
 Project ID: gen-lang-client-0790962798
 
 
+API_KEY: AIzaSyDHb9A8JaM6F10tq8-mLTF1ckNgh9palmU
+
+
+
 
 請用以下 QRCode 填入你的 Email
 
